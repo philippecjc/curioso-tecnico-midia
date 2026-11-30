@@ -324,5 +324,17 @@
   "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/isqueiro-no-carro.jpg",
   "feito_por": "fabrica",
   "pronto_em": "2026-11-30T00:26-03:00"
+ },
+ {
+  "pasta": "porta-do-aviao",
+  "slug": "porta-do-aviao",
+  "titulo": "E se alguém tentar abrir a porta do avião em voo?",
+  "status": "pronto",
+  "postar_em": "2026-12-01T12:00:00-03:00",
+  "legenda": "Em pleno voo, a pressão da cabine segura a porta com força de várias toneladas ✈️\nManda pra quem tem medo de alguém abrir a porta.\n\n#aviao #aviacao #medodevoar #comofunciona #curiosidades #curiosotecnico",
+  "video_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/videos/porta-do-aviao.mp4",
+  "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/porta-do-aviao.jpg",
+  "feito_por": "fabrica",
+  "pronto_em": "2026-11-30T00:30-03:00"
  }
 ]
