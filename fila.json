@@ -365,5 +365,17 @@
   "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/raio-no-cristo.jpg",
   "feito_por": "fabrica",
   "pronto_em": "2026-11-30T00:51-03:00"
+ },
+ {
+  "pasta": "porta-automatica",
+  "slug": "porta-automatica",
+  "titulo": "E se você parar no meio da porta automática?",
+  "status": "pronto",
+  "postar_em": "2026-12-03T12:00:00-03:00",
+  "legenda": "A porta automática vigia a passagem com sensores, e muitas voltam se encostam em alguém 🚪\nManda pra quem tem medo de ficar preso na porta.\n\n#portaautomatica #sensor #tecnologia #comofunciona #curiosidades #curiosotecnico",
+  "video_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/videos/porta-automatica.mp4",
+  "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/porta-automatica.jpg",
+  "feito_por": "fabrica",
+  "pronto_em": "2026-11-30T00:52-03:00"
  }
 ]
