@@ -391,10 +391,15 @@
   "pronto_em": "2026-12-03T10:42-03:00"
  },
  {
-  "status": "reservado",
+  "pasta": "2026-12-03_isqueiro-no-carro-ao-sol-pode-estourar",
+  "slug": "isqueiro-no-carro-ao-sol-pode-estourar",
+  "titulo": "O que acontece com o isqueiro esquecido no carro ao sol?",
+  "status": "pronto",
   "postar_em": "2026-12-04T09:00:00-03:00",
-  "tema": "Como funciona o isqueiro",
+  "legenda": "O gás do isqueiro fica líquido porque está espremido, e no painel quente do carro a pressão lá dentro pode triplicar até o plástico estourar.\nManda pra quem esquece isqueiro no carro.\n\n#curiosotecnico #isqueiro #comofunciona #seguranca #carro #ciencia #curiosidades",
+  "video_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/videos/2026-12-03_isqueiro-no-carro-ao-sol-pode-estourar.mp4",
+  "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/2026-12-03_isqueiro-no-carro-ao-sol-pode-estourar.jpg",
   "feito_por": "nuvem",
-  "reservado_em": "2026-12-03T10:43-03:00"
+  "pronto_em": "2026-12-03T10:52-03:00"
  }
 ]
