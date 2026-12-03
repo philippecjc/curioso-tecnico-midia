@@ -403,10 +403,15 @@
   "pronto_em": "2026-12-03T10:52-03:00"
  },
  {
-  "status": "reservado",
+  "pasta": "2026-12-03_lata-estoura-no-congelador",
+  "slug": "lata-estoura-no-congelador",
+  "titulo": "Por que a lata estoura no congelador?",
+  "status": "pronto",
   "postar_em": "2026-12-04T12:00:00-03:00",
-  "tema": "Como funciona o congelador",
+  "legenda": "No congelador, a água do refrigerante vira gelo, ocupa quase 10% a mais de espaço e ainda expulsa o gás, até a lata rasgar.\nManda pra quem esquece a cerveja no congelador.\n\n#curiosotecnico #congelador #refrigerante #ciencia #fisica #curiosidades #comofunciona",
+  "video_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/videos/2026-12-03_lata-estoura-no-congelador.mp4",
+  "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/2026-12-03_lata-estoura-no-congelador.jpg",
   "feito_por": "nuvem",
-  "reservado_em": "2026-12-03T10:54-03:00"
+  "pronto_em": "2026-12-03T11:04-03:00"
  }
 ]
