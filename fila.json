@@ -389,5 +389,12 @@
   "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/2026-12-03_celular-molhado-arroz-vedacao-agua.jpg",
   "feito_por": "nuvem",
   "pronto_em": "2026-12-03T10:42-03:00"
+ },
+ {
+  "status": "reservado",
+  "postar_em": "2026-12-04T09:00:00-03:00",
+  "tema": "Como funciona o isqueiro",
+  "feito_por": "nuvem",
+  "reservado_em": "2026-12-03T10:43-03:00"
  }
 ]
