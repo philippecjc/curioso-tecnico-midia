@@ -415,10 +415,15 @@
   "pronto_em": "2026-12-03T11:04-03:00"
  },
  {
-  "status": "reservado",
+  "pasta": "2026-12-03_maquina-de-lavar-lotada-lava-pior",
+  "slug": "maquina-de-lavar-lotada-lava-pior",
+  "titulo": "Máquina de lavar cheia até a boca lava pior",
+  "status": "pronto",
   "postar_em": "2026-12-04T16:00:00-03:00",
-  "tema": "Como funciona a máquina de lavar",
+  "legenda": "A máquina de lavar limpa quando a roupa cai e bate na água. Lotada, ela só gira junto e sai suja.\nManda pra quem enche a máquina até a boca.\n\n#curiosotecnico #maquinadelavar #lavarroupa #dicasdecasa #comofunciona #ciencia",
+  "video_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/videos/2026-12-03_maquina-de-lavar-lotada-lava-pior.mp4",
+  "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/2026-12-03_maquina-de-lavar-lotada-lava-pior.jpg",
   "feito_por": "nuvem",
-  "reservado_em": "2026-12-03T11:06-03:00"
+  "pronto_em": "2026-12-03T11:16-03:00"
  }
 ]
