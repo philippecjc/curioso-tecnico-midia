@@ -413,5 +413,12 @@
   "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/2026-12-03_lata-estoura-no-congelador.jpg",
   "feito_por": "nuvem",
   "pronto_em": "2026-12-03T11:04-03:00"
+ },
+ {
+  "status": "reservado",
+  "postar_em": "2026-12-04T16:00:00-03:00",
+  "tema": "Como funciona a máquina de lavar",
+  "feito_por": "nuvem",
+  "reservado_em": "2026-12-03T11:06-03:00"
  }
 ]
