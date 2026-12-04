@@ -427,10 +427,15 @@
   "pronto_em": "2026-12-03T11:16-03:00"
  },
  {
-  "status": "reservado",
+  "pasta": "2026-12-04_foguete-maior-que-predio-de-30-andares",
+  "slug": "foguete-maior-que-predio-de-30-andares",
+  "titulo": "O foguete da Lua era mais alto que um prédio de 30 andares",
+  "status": "pronto",
   "postar_em": "2026-12-04T19:00:00-03:00",
-  "tema": "Como funciona o foguete",
+  "legenda": "O foguete que levou o homem à Lua era mais alto que um prédio de trinta andares, e quase tudo era combustível.\nEle voa no espaço sem ar porque empurra o próprio gás pra trás, igual a um balão de festa.\nManda pra quem acha que foguete empurra o ar.\n\n#curiosotecnico #foguete #saturnov #espaco #ciencia #fisica #comofunciona",
+  "video_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/videos/2026-12-04_foguete-maior-que-predio-de-30-andares.mp4",
+  "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/2026-12-04_foguete-maior-que-predio-de-30-andares.jpg",
   "feito_por": "nuvem",
-  "reservado_em": "2026-12-04T05:58-03:00"
+  "pronto_em": "2026-12-04T06:06-03:00"
  }
 ]
