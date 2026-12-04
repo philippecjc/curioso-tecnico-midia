@@ -451,10 +451,15 @@
   "pronto_em": "2026-12-04T06:18-03:00"
  },
  {
-  "status": "reservado",
+  "pasta": "2026-12-04_extensao-eletrica-enrolada-derrete",
+  "slug": "extensao-eletrica-enrolada-derrete",
+  "titulo": "Extensão enrolada com aquecedor ligado pode derreter",
+  "status": "pronto",
   "postar_em": "2026-12-05T12:00:00-03:00",
-  "tema": "Como funciona a extensão elétrica",
+  "legenda": "Extensão enrolada com aparelho forte ligado acumula calor nas voltas do rolo, e a capa do fio pode derreter.\nManda pra quem liga o aquecedor na extensão enrolada.\n\n#curiosotecnico #extensao #eletricidade #segurancaeletrica #aquecedor #comofunciona #curiosidades",
+  "video_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/videos/2026-12-04_extensao-eletrica-enrolada-derrete.mp4",
+  "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/2026-12-04_extensao-eletrica-enrolada-derrete.jpg",
   "feito_por": "nuvem",
-  "reservado_em": "2026-12-04T16:45-03:00"
+  "pronto_em": "2026-12-04T16:54-03:00"
  }
 ]
