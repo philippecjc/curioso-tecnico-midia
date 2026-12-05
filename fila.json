@@ -489,13 +489,6 @@
  },
  {
   "status": "reservado",
-  "postar_em": "2026-12-06T11:00:00-03:00",
-  "tema": "Fábrica: lote de 30",
-  "feito_por": "fabrica",
-  "reservado_em": "2026-12-04T21:40-03:00"
- },
- {
-  "status": "reservado",
   "postar_em": "2026-12-06T13:00:00-03:00",
   "tema": "Fábrica: lote de 30",
   "feito_por": "fabrica",
@@ -701,5 +694,17 @@
   "capa_url": "https://github.com/philippecjc/curioso-tecnico-midia/releases/download/videos-2026-12/furo-do-cabo-da-panela.jpg",
   "feito_por": "fabrica",
   "pronto_em": "2026-12-04T22:23-03:00"
+ },
+ {
+  "pasta": "desodorante-no-carro",
+  "slug": "desodorante-no-carro",
+  "titulo": "Desodorante no carro ao sol: o aviso que ninguém lê",
+  "status": "pronto",
+  "postar_em": "2026-12-06T11:00:00-03:00",
+  "legenda": "Toda lata de aerossol avisa: nada acima de 50 °C. E o carro fechado no sol passa dos 60.\nManda pra quem deixa desodorante no porta-luvas.\n\n#desodorante #aerossol #carro #seguranca #curiosidades #curiosotecnico",
+  "video_url": "https://github.com/philippecjc/curioso-tecnico-midia/releases/download/videos-2026-12/desodorante-no-carro.mp4",
+  "capa_url": "https://github.com/philippecjc/curioso-tecnico-midia/releases/download/videos-2026-12/desodorante-no-carro.jpg",
+  "feito_por": "fabrica",
+  "pronto_em": "2026-12-04T22:37-03:00"
  }
 ]
