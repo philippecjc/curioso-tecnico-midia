@@ -442,13 +442,14 @@
   "pasta": "2026-12-04_cambio-embreagem-subida-gasta-disco",
   "slug": "cambio-embreagem-subida-gasta-disco",
   "titulo": "Você gasta a embreagem parado na subida?",
-  "status": "pronto",
+  "status": "descartado",
   "postar_em": "2026-12-05T09:00:00-03:00",
   "legenda": "Segurar o carro na subida com a embreagem pela metade faz o disco patinar, esquentar e virar pó.\nManda pra quem segura o carro na embreagem.\n\n#curiosotecnico #cambio #embreagem #carro #mecanica #dicasdecarro #comofunciona",
   "video_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/videos/2026-12-04_cambio-embreagem-subida-gasta-disco.mp4",
   "capa_url": "https://raw.githubusercontent.com/philippecjc/curioso-tecnico-midia/main/capas/2026-12-04_cambio-embreagem-subida-gasta-disco.jpg",
   "feito_por": "nuvem",
-  "pronto_em": "2026-12-04T06:18-03:00"
+  "pronto_em": "2026-12-04T06:18-03:00",
+  "obs": "tema repetido (segurar-na-embreagem, 30/11); tirado da fila a pedido do dono"
  },
  {
   "pasta": "2026-12-04_extensao-eletrica-enrolada-derrete",
