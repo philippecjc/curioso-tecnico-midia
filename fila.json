@@ -489,13 +489,6 @@
  },
  {
   "status": "reservado",
-  "postar_em": "2026-12-06T13:00:00-03:00",
-  "tema": "Fábrica: lote de 30",
-  "feito_por": "fabrica",
-  "reservado_em": "2026-12-04T21:40-03:00"
- },
- {
-  "status": "reservado",
   "postar_em": "2026-12-06T16:00:00-03:00",
   "tema": "Fábrica: lote de 30",
   "feito_por": "fabrica",
@@ -706,5 +699,17 @@
   "capa_url": "https://github.com/philippecjc/curioso-tecnico-midia/releases/download/videos-2026-12/desodorante-no-carro.jpg",
   "feito_por": "fabrica",
   "pronto_em": "2026-12-04T22:37-03:00"
+ },
+ {
+  "pasta": "idade-do-pneu",
+  "slug": "idade-do-pneu",
+  "titulo": "Pneu novo pode ter anos de idade: olha esses 4 números",
+  "status": "pronto",
+  "postar_em": "2026-12-06T13:00:00-03:00",
+  "legenda": "Os 4 últimos números do código DOT são a semana e o ano em que o pneu foi feito. Ex.: 2421 = semana 24 de 2021.\nManda pra quem vai trocar os pneus do carro.\n\n#pneu #carro #dicasautomotivas #seguranca #curiosidades #curiosotecnico",
+  "video_url": "https://github.com/philippecjc/curioso-tecnico-midia/releases/download/videos-2026-12/idade-do-pneu.mp4",
+  "capa_url": "https://github.com/philippecjc/curioso-tecnico-midia/releases/download/videos-2026-12/idade-do-pneu.jpg",
+  "feito_por": "fabrica",
+  "pronto_em": "2026-12-04T22:44-03:00"
  }
 ]
